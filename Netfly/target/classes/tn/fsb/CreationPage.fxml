@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<?import javafx.scene.control.PasswordField?>
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="900.0" style="-fx-background-color: black;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="tn.fsb.controller.CreationPageController">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="440.4000244140625" minWidth="10.0" prefWidth="378.9999755859375" />
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="810.3999923706054" minWidth="10.0" prefWidth="520.6000244140625" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints maxHeight="200.80000915527344" minHeight="10.0" prefHeight="193.5999969482422" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="123.20000000000002" minHeight="10.0" prefHeight="112.40000610351561" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="106.40001220703124" minHeight="10.0" prefHeight="93.80000610351561" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="103.80001831054688" minHeight="10.0" prefHeight="94.39999389648438" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="146.4000244140625" minHeight="10.0" prefHeight="111.99997558593748" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="95.9999877929688" minHeight="10.0" prefHeight="90.4000122070313" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <Label alignment="CENTER" cache="true" contentDisplay="CENTER" graphicTextGap="10.0" prefHeight="53.0" prefWidth="600.0" text="NETFLY" textFill="#d91212" textOverrun="CLIP">
+         <font>
+            <Font name="Britannic Bold" size="73.0" />
+         </font>
+      </Label>
+      <Label prefHeight="18.0" prefWidth="186.0" text="Username" textFill="WHITE" translateX="70.0" GridPane.rowIndex="1">
+         <font>
+            <Font name="Arial" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="-13.0" text="Email" textFill="WHITE" translateX="70.0" GridPane.rowIndex="2">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label text="Password" textFill="WHITE" translateX="70.0" GridPane.rowIndex="3">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label text="Confirm Password" textFill="WHITE" translateX="70.0" GridPane.rowIndex="4">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <TextField fx:id="usernameField" maxWidth="350.0" prefHeight="26.0" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+      <TextField fx:id="emailField" maxWidth="350.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+      <PasswordField fx:id="passwordField" maxWidth="350.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+      <PasswordField fx:id="verifypwdField" maxWidth="350.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+      <Text fill="#ff5555" strokeType="OUTSIDE" strokeWidth="0.0" text="Create an account and join the fun" GridPane.columnIndex="1">
+         <font>
+            <Font name="Bell MT" size="35.0" />
+         </font>
+      </Text>
+      <Button onAction="#continueButton" maxHeight="25.0" maxWidth="125.0" mnemonicParsing="false" style="-fx-background-color: red;" text="CONTINUE" textFill="WHITE" translateX="250.0" GridPane.rowIndex="5" />
+      <Button onAction="#cancelButton" maxHeight="25.0" maxWidth="125.0" mnemonicParsing="false" style="-fx-background-color: red;" text="Cancel" textFill="WHITE" translateX="500.0" GridPane.rowIndex="5" />
+   </children>
+</GridPane>

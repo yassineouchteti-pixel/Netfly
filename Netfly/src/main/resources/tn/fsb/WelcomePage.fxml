@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<GridPane alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" opacity="0.61" prefHeight="650.0" prefWidth="900.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.fsb.controller.WelcomePageController">
+  <columnConstraints>
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+  </columnConstraints>
+  <rowConstraints>
+      <RowConstraints maxHeight="127.79999389648438" minHeight="10.0" prefHeight="65.3999755859375" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="279.2000366210938" minHeight="0.0" prefHeight="134.80000610351559" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="314.3999938964844" minHeight="10.0" prefHeight="177.60001220703123" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="210.9999877929688" minHeight="10.0" prefHeight="210.9999877929688" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <Label fx:id="pageTitle" alignment="CENTER" cache="true" contentDisplay="CENTER" graphicTextGap="10.0" prefHeight="53.0" prefWidth="600.0" text="NETFLY" textFill="#d91212" textOverrun="CLIP">
+         <font>
+            <Font name="Britannic Bold" size="73.0" />
+         </font>
+      </Label>
+      <Label prefHeight="450.0" prefWidth="900.0" style="-fx-background-color: black;" textAlignment="JUSTIFY" textFill="WHITE" wrapText="true" GridPane.rowIndex="1">
+         <font>
+            <Font name="Arabic Typesetting" size="19.0" />
+         </font>
+      </Label>
+      <Label contentDisplay="CENTER" prefHeight="139.0" prefWidth="300.0" text="Your way into the world of movies" textAlignment="CENTER" textFill="WHITE" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <font>
+            <Font name="Bell MT Bold" size="33.0" />
+         </font>
+      </Label>
+      <Button fx:id="btsignUp" mnemonicParsing="false" onAction="#signUp" prefHeight="10.0" prefWidth="150.0" style="-fx-background-color: red;" text="SIGN UP" textFill="WHITE" translateX="75.0" GridPane.columnIndex="2" />
+      <Button fx:id="btgetStarted" mnemonicParsing="false" onAction="#getStarted" prefHeight="60.0" prefWidth="175.0" style="-fx-background-color: red;" text="GET STARTED" textFill="WHITE" translateX="65.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Button>
+      <Label prefHeight="27.0" prefWidth="246.0" text="Only for 9.99$ a month" textFill="WHITE" translateX="55.0" translateY="-65.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <GridPane GridPane.rowIndex="3">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="73.0" prefWidth="300.0" text="Watch everywhere" textFill="WHITE">
+               <font>
+                  <Font name="Bodoni MT Bold" size="25.0" />
+               </font>
+            </Label>
+            <Label prefHeight="70.0" prefWidth="300.0" style="-fx-background-color: dar;" text="Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV." textFill="WHITE" wrapText="true" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Bell MT" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+      <GridPane GridPane.columnIndex="1" GridPane.rowIndex="3">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="73.0" prefWidth="300.0" text="Download and watch" textFill="WHITE">
+               <font>
+                  <Font name="Bodoni MT Bold" size="25.0" />
+               </font>
+            </Label>
+            <Label prefHeight="70.0" prefWidth="300.0" style="-fx-background-color: dar;" text="Save your favorites easily and always have something to watch." textFill="WHITE" wrapText="true" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Bell MT" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+      <GridPane GridPane.columnIndex="2" GridPane.rowIndex="3">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="73.0" prefWidth="300.0" text="Enjoy on your TV" textFill="WHITE">
+               <font>
+                  <Font name="Bodoni MT Bold" size="25.0" />
+               </font>
+            </Label>
+            <Label prefHeight="70.0" prefWidth="300.0" style="-fx-background-color: dar;" text="Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more." textFill="WHITE" wrapText="true" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Bell MT" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+   </children>
+</GridPane>
